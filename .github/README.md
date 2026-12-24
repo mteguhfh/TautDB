@@ -18,6 +18,7 @@ Built with **Rust + Tauri 2** for **MariaDB · MySQL · PostgreSQL · SQLite**
 [![Platform: macOS & Windows](https://img.shields.io/badge/Platform-macOS%20%C2%B7%20Windows%20x64-111111.svg)](https://github.com/kakeru007/TautDB/releases/latest)
 [![Support on Trakteer](https://img.shields.io/badge/Support-Trakteer-BE1E2D.svg)](https://trakteer.id/tautDB)
 [![Support on SociaBuzz](https://img.shields.io/badge/Support-SociaBuzz-6BB536.svg)](https://sociabuzz.com/tautdb/tribe)
+[![Support on Patreon](https://img.shields.io/badge/Support-Patreon-F96854.svg?logo=patreon&logoColor=white)](https://www.patreon.com/cw/waladhoolin)
 
 [Download Latest Release](https://github.com/kakeru007/TautDB/releases/latest) · [Feature Matrix](#engine-feature-matrix) · [6-Way Benchmarks](#reproducible-6-way-live-benchmarks) · [Full Technical README](../tautdb/README.md) · [Support TautDB](#support-tautdb)
 
@@ -133,6 +134,7 @@ TautDB is free and open source. If it saves you time, you can support its develo
 
 - [**Trakteer**](https://trakteer.id/tautDB) — QRIS, e-wallets, bank transfer (Indonesia).
 - [**SociaBuzz**](https://sociabuzz.com/tautdb/tribe) — for supporters outside Indonesia; available payment methods are shown at checkout.
+- [**Patreon**](https://www.patreon.com/cw/waladhoolin) — international supporters can also donate via Patreon.
 
 The current goal is an **Apple Developer ID** so macOS builds can be notarized and install without the *Open Anyway* step. Next is a **Windows code-signing certificate** to remove the SmartScreen warning. Progress is shown on the donation pages.
 
